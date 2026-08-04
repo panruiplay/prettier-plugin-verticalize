@@ -1,5 +1,5 @@
-import { parse } from 'recast'
-import BabelTsParser from 'recast/parsers/babel-ts.js'
+import { parse } from 'recast-gailrio-fix'
+import BabelTsParser from 'recast-gailrio-fix/parsers/babel-ts.js'
 import { Node, Program, Comment } from '@babel/types'
 import { AlignContext, Options } from './types'
 import MagicString from 'magic-string'

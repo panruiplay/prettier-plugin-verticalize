@@ -10,7 +10,13 @@ import {
   AssignmentExpression,
 } from '@babel/types'
 import MagicString from 'magic-string'
-import { LineInfo } from 'recast/lib/parser'
+
+export interface LineInfo {
+  line: string
+  indent: number
+  sliceStart: number
+  sliceEnd: number
+}
 
 export interface Options {
   minGroupSize: number
@@ -30,7 +36,13 @@ export interface Options {
 }
 
 export interface AlignContext {
-  ast: File
+  ast: Omit<File, 'loc'> & {
+    loc: SourceLocation & {
+      lines: {
+        infos: LineInfo[]
+      }
+    }
+  }
   magicString: MagicString
   tokens: Token[]
   comments: Comment[]

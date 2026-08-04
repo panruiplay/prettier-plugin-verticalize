@@ -7,7 +7,7 @@ import {
   HasInitDeclaratorGroup,
   SingleVariableDeclarationGroup,
 } from './types'
-import { visit, types } from 'recast'
+import { visit, types } from 'recast-gailrio-fix'
 import {
   AssignmentExpression,
   Token,

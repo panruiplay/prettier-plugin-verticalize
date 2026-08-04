@@ -1,6 +1,6 @@
 {
   "name": "prettier-plugin-verticalize",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "a Prettier plugin for vertically aligning your code.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -50,7 +50,7 @@
     "@babel/parser": "7.29.7",
     "@babel/types": "7.29.7",
     "magic-string": "^0.30.21",
-    "recast": "0.23.11"
+    "recast-gailrio-fix": "0.23.19"
   },
   "devDependencies": {
     "@eslint/js": "^9.27.0",
